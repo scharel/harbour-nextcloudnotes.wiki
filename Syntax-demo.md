@@ -83,7 +83,7 @@ This raw text will be rendered as shown in the screenshots below.
     
     # Tables
     |Header 1    |Header 2    |Header 3    |
-    |:-----------|:----------:|------------:|
+    |:-----------|:----------:|-----------:|
     |Content 1.1 |Content 2.1 |Content 3.1 |
     |Content 1.2 |Content 2.2 |Content 3.2 |
     |Content 1.3 |Content 2.3 |Content 3.3 |
@@ -94,8 +94,18 @@ This raw text will be rendered as shown in the screenshots below.
 
 ## Screenshots
 
-![Markdown rendering 1](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181205_001.png)
-![Markdown rendering 1](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181205_002.png)
-![Markdown rendering 1](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181205_003.png)
-![Markdown rendering 1](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181205_004.png)
-![Markdown rendering 1](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181205_005.png)
+![Markdown rendering 01](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_001.png)
+![Markdown rendering 02](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_002.png)
+![Markdown rendering 03](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_003.png)
+![Markdown rendering 04](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_004.png)
+![Markdown rendering 05](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_005.png)
+![Markdown rendering 06](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_006.png)
+![Markdown rendering 07](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_007.png)
+![Markdown rendering 08](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_008.png)
+![Markdown rendering 09](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_009.png)
+![Markdown rendering 10](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_010.png)
+![Markdown rendering 11](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_011.png)
+![Markdown rendering 12](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_012.png)
+![Markdown rendering 13](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_013.png)
+![Markdown rendering 14](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_014.png)
+![Markdown rendering 15](https://cloud.scharel.name/s/harbour-nextcloudnotes/download?path=/Screenshots&files=Bildschirmfoto_20181211_015.png)
